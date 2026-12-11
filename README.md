@@ -1,16 +1,52 @@
-# React + Vite
+# ReactJS Assessment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Run the Project
 
-Currently, two official plugins are available:
+1. Open the project folder in VS Code.
+2. Install packages:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+   ```bash
+   npm install
+   ```
 
-## React Compiler
+3. Start the project:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+   ```bash
+   npm run dev
+   ```
 
-## Expanding the ESLint configuration
+4. Open the website URL shown in the terminal.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Files
+
+- `src/App.jsx` — Main page and all components used in the assessment.
+- `src/main.jsx` — Starts the React application.
+- `src/App.css` — Styles for `App.jsx`.
+- `src/index.css` — Global styles.
+- `src/components/` — React component files.
+- `src/pages/` — Dashboard, profile, settings, and product details pages.
+- `src/app/store.js` — Redux store setup.
+- `src/features/counter/counterSlice.js` — Redux counter logic.
+- `package.json` — Project dependencies and commands.
+- `index.html` — Main HTML page loaded by Vite.
+- `vite.config.js` — Vite configuration.
+
+## Component List
+
+- `src/components/1.PostCard.jsx` — Post card component.
+- `src/components/2.UserGreeting.jsx` — User greeting component.
+- `src/components/3.StatusSelection.jsx` — Status selection component.
+- `src/components/4.NumberList.jsx` — Number list component.
+- `src/components/5.Products.jsx` — Products component.
+- `src/components/6.AxiosApi.jsx` — API call example using Axios.
+- `src/components/7. Theme_switching/` — Theme context components.
+- `src/components/8.ReduxCounter.jsx` — Redux counter component.
+- `src/components/9.Navbar.jsx` — Website navigation component.
+- `src/components/10.ProductList.jsx` — Product list page.
+- `src/components/11.ExpensiveCalculation.jsx` — Expensive calculation example.
+
+## Build the Project
+
+```bash
+npm run build
+```
