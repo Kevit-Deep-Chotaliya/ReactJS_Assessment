@@ -11,13 +11,14 @@ import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
 import ChildA from './components/7. Theme_switching/ChildA';
+import ExpensiveCalculation from './components/11.ExpensiveCalculation';
 
 export const UserContext = createContext();
 export const ThemeContext = createContext();
 
 function App() {
 
-    const [User, setUser] = useState({ name: "Deep" });
+    const [User, setUser] = useState({ name: "Jay" });
     const [theme, setTheme] = useState("light");
 
     const user = {
@@ -82,6 +83,10 @@ function App() {
                     <Route path="/settings" element={<Settings />} />
                 </Routes>
             </BrowserRouter>
+
+            <hr />
+
+            <ExpensiveCalculation />
 
         </>
     );
