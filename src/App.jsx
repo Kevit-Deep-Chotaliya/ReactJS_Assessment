@@ -1,6 +1,7 @@
 import './App.css'
 import PostCard from './components/1.PostCard'
 import UserGreeting from './components/2.UserGreeting';
+import StatusSelection from './components/3.StatusSelection';
 import User from './components/6.AxiosApi'
 import ReduxCounter from './components/8.ReduxCounter'
 
@@ -26,11 +27,17 @@ function App() {
         />
       </div>
       <hr />
-      <ReduxCounter />
+      <StatusSelection />
       <hr />
       <User />
+      <hr />
+      <ReduxCounter />
+
+
     </>
   )
 }
 
 export default App
+
+
