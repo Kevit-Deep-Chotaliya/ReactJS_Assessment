@@ -14,6 +14,8 @@ import ChildA from './components/7. Theme_switching/ChildA';
 import ExpensiveCalculation from './components/11.ExpensiveCalculation';
 import ProductList from "./components/10.ProductList";
 import ProductDetails from "./pages/ProductDetails";
+import Products from './components/5.Products';
+import AxiosApi from './components/6.AxiosApi';
 
 export const UserContext = createContext();
 export const ThemeContext = createContext();
@@ -48,6 +50,14 @@ function App() {
             <hr />
 
             <NumberList />
+
+            <hr />
+
+            <Products />
+
+            <hr />
+
+            <AxiosApi />
 
             <hr />
 

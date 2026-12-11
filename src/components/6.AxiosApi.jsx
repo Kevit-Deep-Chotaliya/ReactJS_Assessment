@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 
-const User = () => {
+const AxiosApi = () => {
     const [user, setUser] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
@@ -35,11 +35,11 @@ const User = () => {
 
     return (
         <div>
-            <h2>6. User Information</h2>
+            <h2>6. Axios API (User Information)</h2>
             <p>Name: {user.name}</p>
             <p>Email: {user.email}</p>
         </div>
     );
 };
 
-export default User;
+export default AxiosApi;

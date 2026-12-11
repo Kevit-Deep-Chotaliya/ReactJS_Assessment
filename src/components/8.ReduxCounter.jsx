@@ -10,17 +10,19 @@ const ReduxCounter = () => {
         <div>
             <h2>8. Redux Counter</h2>
             <p>Count: {count}</p>
-            <button onClick={() => dispatch(increment())}>
-                Increment
-            </button>
+            <div style={{ display: "flex", gap: "10px" }}>
+                <button onClick={() => dispatch(increment())}>
+                    Increment
+                </button>
 
-            <button onClick={() => dispatch(decrement())}>
-                Decrement
-            </button>
+                <button onClick={() => dispatch(decrement())}>
+                    Decrement
+                </button>
 
-            <button onClick={() => dispatch(reset())}>
-                Reset
-            </button>
+                <button onClick={() => dispatch(reset())}>
+                    Reset
+                </button>
+            </div>
         </div>
     );
 }

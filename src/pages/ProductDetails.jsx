@@ -6,7 +6,7 @@ const products = [
         id: 101,
         name: "Laptop",
         price: 50000,
-        description: "High performance laptop"
+        description: "Lenovo laptop"
     },
     {
         id: 102,
@@ -53,3 +53,4 @@ const ProductDetails = () => {
 };
 
 export default ProductDetails;
+
