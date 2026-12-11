@@ -1,68 +1,90 @@
-import './App.css'
-import PostCard from './components/1.PostCard'
+import './App.css';
+import { createContext, useState } from 'react';
+import PostCard from './components/1.PostCard';
 import UserGreeting from './components/2.UserGreeting';
 import StatusSelection from './components/3.StatusSelection';
 import NumberList from './components/4.NumberList';
-import User from './components/6.AxiosApi'
-import ReduxCounter from './components/8.ReduxCounter'
-import Navbar from './components/9.Navbar';
+import ReduxCounter from './components/8.ReduxCounter';
+import Navbar from './components/9.Navbar'
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
+import ChildA from './components/7. Theme_switching/ChildA';
+
+export const UserContext = createContext();
+export const ThemeContext = createContext();
 
 function App() {
 
-  const user = {
-    name: "Avinash",
-    role: "Guest"
-  };
+    const [User, setUser] = useState({ name: "Deep" });
+    const [theme, setTheme] = useState("light");
 
-  return (
-    <>
-      <h1>ReactJS</h1>
+    const user = {
+        name: "Avinash",
+        role: "Guest"
+    };
 
-      <PostCard />
-      <hr />
-      <div>
-        <h2>2. User Dashboard</h2>
+    return (
+        <>
+            <h1>ReactJS</h1>
 
-        <UserGreeting
-          name={user.name}
-          role={user.role}
-        />
-      </div>
-      <hr />
-      <StatusSelection />
-      <hr />
-      <NumberList />
-      <hr />
-      <User />
-      <hr />
-      <ReduxCounter />
-      <hr />
+            <PostCard />
 
-      <BrowserRouter>
-        <div>
-          <Navbar />
-          <Routes>
-            <Route path="/" element={<Dashboard />} />
+            <hr />
 
-            <Route path="/profile" element={<Profile />} />
+            <UserGreeting
+                name={user.name}
+                role={user.role}
+            />
 
-            <Route path="/settings" element={<Settings />} />
-          </Routes>
-        </div>
-      </BrowserRouter>
+            <hr />
 
+            <StatusSelection />
 
-    </>
-  )
+            <hr />
+
+            <NumberList />
+
+            <hr />
+
+            <div>
+                <UserContext.Provider value={User}>
+                    <ThemeContext.Provider value={{ theme, setTheme }}>
+
+                        <div
+                            id="container"
+                            style={{
+                                backgroundColor: theme === 'light'
+                                    ? 'beige'
+                                    : 'darkgrey'
+                            }}
+                        >
+                            <ChildA />
+                        </div>
+
+                    </ThemeContext.Provider>
+                </UserContext.Provider>
+            </div>
+
+            <hr />
+
+            <ReduxCounter />
+
+            <hr />
+
+            <BrowserRouter>
+                <Navbar />
+
+                <Routes>
+                    <Route path="/" element={<Dashboard />} />
+                    <Route path="/profile" element={<Profile />} />
+                    <Route path="/settings" element={<Settings />} />
+                </Routes>
+            </BrowserRouter>
+
+        </>
+    );
 }
 
 export default App;
-
-
-
-
-
