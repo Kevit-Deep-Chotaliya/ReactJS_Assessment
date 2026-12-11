@@ -20,7 +20,7 @@ function App() {
 
   return (
     <>
-      <div>Project</div>
+      <h1>ReactJS</h1>
 
       <PostCard />
       <hr />
