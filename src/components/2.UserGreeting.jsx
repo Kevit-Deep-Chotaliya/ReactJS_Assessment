@@ -19,6 +19,7 @@ const UserGreeting = ({ name, role }) => {
 
     return (
         <div>
+            <h2>2. UserGreeting Component</h2>
             <h2>Hello, {name}!</h2>
             <p>Role: {role}</p>
             <h3>{getGreeting()}</h3>

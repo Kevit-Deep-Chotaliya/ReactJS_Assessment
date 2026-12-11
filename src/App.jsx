@@ -6,12 +6,14 @@ import StatusSelection from './components/3.StatusSelection';
 import NumberList from './components/4.NumberList';
 import ReduxCounter from './components/8.ReduxCounter';
 import Navbar from './components/9.Navbar'
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 import Settings from "./pages/Settings";
 import ChildA from './components/7. Theme_switching/ChildA';
 import ExpensiveCalculation from './components/11.ExpensiveCalculation';
+import ProductList from "./components/10.ProductList";
+import ProductDetails from "./pages/ProductDetails";
 
 export const UserContext = createContext();
 export const ThemeContext = createContext();
@@ -86,6 +88,30 @@ function App() {
 
             <hr />
 
+            <BrowserRouter>
+
+                <nav>
+                    <Link to="/">Home</Link>
+                </nav>
+
+                <Routes>
+
+                    <Route
+                        path="/"
+                        element={<ProductList />}
+                    />
+
+                    <Route
+                        path="/products/:id"
+                        element={<ProductDetails />}
+                    />
+
+                </Routes>
+
+            </BrowserRouter>
+
+            <hr />
+
             <ExpensiveCalculation />
 
         </>
@@ -93,3 +119,6 @@ function App() {
 }
 
 export default App;
+
+
+

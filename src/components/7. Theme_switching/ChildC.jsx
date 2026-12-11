@@ -16,6 +16,7 @@ const ChildC = () => {
 
     return (
         <div>
+            <h2>7. Theme Switching</h2>
             <button onClick={ToggleTheme}>
                 Change Theme
             </button>
