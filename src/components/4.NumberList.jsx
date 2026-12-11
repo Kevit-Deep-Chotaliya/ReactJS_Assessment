@@ -18,9 +18,9 @@ const NumberList = () => {
                 <div key={number}>
                     <span>{number}</span>
 
-                    <button 
+                    <button
                         onClick={() => handleDelete(number)}
-                        style={{color:"red", backgroundColor: "white", margin: "5px"}}>
+                        style={{ color: "red", backgroundColor: "white", margin: "5px" }}>
                         Delete
                     </button>
                 </div>
