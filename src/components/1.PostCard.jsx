@@ -19,7 +19,7 @@ const PostCard = () => {
     return (
         <div>
             <h2>1. PostCard Component</h2>
-            <h2><strong>Title: </strong>React Learning</h2>
+            <h2><strong>Title: </strong>ReactJS</h2>
 
             <p>
                 <strong>Description: </strong>
